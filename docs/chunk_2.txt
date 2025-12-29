@@ -1,0 +1,12 @@
+Cloud & DevOps:Azure, AWS/GCP (familiarity), CI/CD, Git, UNIX/Linux, OS Concepts, OAuth, SSL, Workflow Automation.
+Others:XR/VR, microcontrollers, Git, Defect tracking, XML, XSL, PC/CPU Architecture, Embedded Systems, MongoDB.
+EDUCATION
+8/2025 - PresentMaster of Science (Information Technology, AI & ML minors)Kennesaw State University, Georgia, USA
+GPA: Not yet Available
+8/2023 - 6/2024Bachelor of Science (Computer Science)Blekinge Institute of Technology, Sweden
+GPA: (No GPA system in Sweden)
+06/2020 - 7/2023Bachelor of Engineering & Technology (Computer Science)S V University, India
+GPA: 8.6/10
+WORK EXPERIENCE
+8/2025 - PresentGraduate Research AssistantKennesaw State University, GA, USA
+•Conducting Human–AI interaction studies focusing on immersive XR/VR development for training and

@@ -1,0 +1,8 @@
+SKILLS
+Languages:C, C++, Java, Python, R, JavaScript, TypeScript, SQL, Perl, Shell scripting, UML.
+Artificial Intelligence & Machine Learning:PyTorch, TensorFlow, Hugging Face, LangChain, scikit-learn, CoreML, GenAI,
+NLP, RAG, ML Algorithms, Predictive Analytics, AI Models, Data Modeling Analytics, Agentic AI, Multi-Agent Systems, Agent
+Orchestration Frameworks, LLM Fine-Tuning, Synthetic Data Generation, LLM Evaluation, Prompt Engineering.
+Software Development:NodeJS, AngularJS, Data Structures & Algorithms, Object-Oriented Design, System Design, Soft-
+ware Architectures, Client–Server Protocols & APIs, SDLC, Software Testing & Debugging, Validation, Prototyping.
+Cloud & DevOps:Azure, AWS/GCP (familiarity), CI/CD, Git, UNIX/Linux, OS Concepts, OAuth, SSL, Workflow Automation.

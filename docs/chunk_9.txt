@@ -1,0 +1,11 @@
+PUBLICATIONS
+8/2023 - 5/2024WebAssembly performance analysis: A comparative study of C++ and Rust implementationsDIVA
+•The primary aim is to assess the performance of WebAssembly(Wasm) modules.
+•Link
+AWARDS AND ACTIVITIES
+4/2023Innovative and Management of the year AwardS V University, India
+Received the “Best Innovative Start-up Idea Award” at the National Start-up Conference conducted
+at S V University, India with Ministry of Science and technology, Government of India for our ‘MocX.
+2/2017Google Code to learn S V University, India
+Certified by Google India code to learn and in collaboration with Massachusetts Institute of tech-
+nology (USA).

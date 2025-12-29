@@ -1,0 +1,14 @@
+PROJECTS
+Machine LearningCovid-19 Spread Detection github.com/ML(Cov-19
+•A ML model used to predict and analyze the spread of covid-19 in different countries around the world.
+•Python/Pandas/data sets/Matplotlib/data analytics/Numpy/Git
+Mobile applicationElevate "motivational quotes" appgithub.com/motiv-app
+•Application built to uplift the mood of the user by displaying motivational quotes.
+•Flutter/UI/UX/Android Studio/SwiftUI/API’S/Dart/Git
+Web DevelopmentOnline Mock Interview scheduling platformgithub.com/MocX
+•A Platform where students can schedule mock interview with domain experts.
+•Python(Django)/UI/UX/PostgresSql/Google Cloud/API’S/Git
+Full Stack Develop-
+ment
+Online E-commerce applicationgithub.com/E-comm
+•End-to-end Online E-commerce application for grocery shopping.

@@ -1,0 +1,12 @@
+•Completed certification course on cloud computing offered by Linkedin learning.
+•Credential ID: AQj8zYuiCbOTLi0Fnl9Wgdy3EX1k
+6/2022 - 10/2022Cryptography and Network Security CertificateNPTEL
+•Completed certification course on Cryptography and Network Security offered by NPTEL.
+•Credential ID 2022-23/ML-321758
+2/2022 - 5/2022Blockchain and its applications CertificateNPTEL
+•Completed certification course on Blockchain and its applications offered by NPTEL.
+•Credential ID NPTEL22CS44514340497
+10/2021 - 12/2021M001: MongoDB Basics MongoDB University
+•Completed certification course on MongoDB basics offered by MongoDB University.
+PUBLICATIONS
+8/2023 - 5/2024WebAssembly performance analysis: A comparative study of C++ and Rust implementationsDIVA

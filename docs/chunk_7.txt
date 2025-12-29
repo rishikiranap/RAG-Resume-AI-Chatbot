@@ -1,0 +1,14 @@
+ment
+Online E-commerce applicationgithub.com/E-comm
+•End-to-end Online E-commerce application for grocery shopping.
+•Angular framework / HTML / CSS / UI/UX / API’S / Git / ExpressJS / SQL
+Computer VisionStudents Facial attendance recognitiongithub.com/SFAR
+•A real-time attendance system using a webcam. It captures video frames, detects faces in the frames,
+and compares them to a known set of faces.
+•OpenCV/Numpy/Object-oriented programming
+CERTIFICATIONS
+9/2023 - 11/2023PH125.8x: Data Science: Machine LearningEdx, HarvardX
+•Completed course on Data Science(Machine Learning) offered by Harvard University.
+•Certificate : Link
+2/2023 - 3/2023Cloud Computing: Core ConceptsLinkedin Learning
+•Completed certification course on cloud computing offered by Linkedin learning.

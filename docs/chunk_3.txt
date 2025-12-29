@@ -1,0 +1,11 @@
+•Conducting Human–AI interaction studies focusing on immersive XR/VR development for training and
+simulation environments.
+•Developing a triage simulation in Unity, involving scenario design, interaction mechanics, and real-time
+user performance tracking to enhance learning outcomes.
+6/2024 - 6/2025AI Software Developer R&DEricsson HQ, Stockholm, Sweden
+•Developed Flow-Experience Designer XR Tool using GenAI, Unity, and NodeJS, improving customer en-
+gagement by 80%.
+•Trained and fine-tuned large language models (LLMs) and implemented (RAG) pipelines, achieving
+70–80% improvement in task-specific evaluation metrics.
+•Delivered next-gen AI solutions for major telecom clients including Verizon, T-Mobile, and AT&T, impacting
+over 300+ customer units and 5 million end-users.
